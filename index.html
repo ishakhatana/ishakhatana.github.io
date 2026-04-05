@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Isha Khatana - Lead AI Engineer | Building production AI systems for semiconductor manufacturing, robotics, and generative AI">
+    <title>Isha Khatana | Lead AI Engineer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e40af;
+            --text-primary: #1f2937;
+            --text-secondary: #6b7280;
+            --bg-primary: #ffffff;
+            --bg-secondary: #f9fafb;
+            --border-color: #e5e7eb;
+            --card-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            --card-shadow-hover: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background: var(--bg-primary);
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-primary);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-top: 80px;
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .hero .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            opacity: 0.95;
+        }
+
+        .hero .tagline {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        .social-links a {
+            color: white;
+            font-size: 1.5rem;
+            transition: transform 0.3s, opacity 0.3s;
+        }
+
+        .social-links a:hover {
+            transform: translateY(-3px);
+            opacity: 0.8;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        section {
+            padding: 5rem 0;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 3rem;
+            text-align: center;
+            color: var(--text-primary);
+        }
+
+        /* About Section */
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-secondary);
+        }
+
+        .about-content p {
+            margin-bottom: 1.5rem;
+        }
+
+        .interests {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 2rem;
+            justify-content: center;
+        }
+
+        .interest-tag {
+            background: var(--bg-secondary);
+            padding: 0.5rem 1.5rem;
+            border-radius: 20px;
+            font-weight: 500;
+            color: var(--text-primary);
+            border: 2px solid var(--border-color);
+        }
+
+        /* Experience Section */
+        .experience-grid {
+            display: grid;
+            gap: 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .experience-card {
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: var(--card-shadow);
+            transition: all 0.3s;
+        }
+
+        .experience-card:hover {
+            box-shadow: var(--card-shadow-hover);
+            transform: translateY(-5px);
+        }
+
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .experience-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .experience-company {
+            font-size: 1.1rem;
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .experience-period {
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .experience-description {
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-top: 1rem;
+        }
+
+        .experience-description ul {
+            margin-left: 1.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .experience-description li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Projects Section */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: var(--card-shadow);
+            transition: all 0.3s;
+        }
+
+        .project-card:hover {
+            box-shadow: var(--card-shadow-hover);
+            transform: translateY(-5px);
+        }
+
+        .project-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .project-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        .project-description {
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 1rem;
+        }
+
+        .project-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .project-link {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .project-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Blog Section */
+        #blog {
+            background: var(--bg-secondary);
+        }
+
+        .blog-grid {
+            display: grid;
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .blog-card {
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: var(--card-shadow);
+            transition: all 0.3s;
+        }
+
+        .blog-card:hover {
+            box-shadow: var(--card-shadow-hover);
+            transform: translateY(-5px);
+        }
+
+        .blog-date {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .blog-title {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        .blog-title a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .blog-title a:hover {
+            color: var(--primary-color);
+        }
+
+        .blog-excerpt {
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin-bottom: 1rem;
+        }
+
+        .blog-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .blog-tag {
+            background: var(--bg-secondary);
+            padding: 0.25rem 0.75rem;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            color: var(--text-primary);
+        }
+
+        .blog-link {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .blog-link:hover {
+            text-decoration: underline;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 3rem;
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+        }
+
+        .error {
+            background: #fef3c7;
+            border: 1px solid #f59e0b;
+            border-radius: 8px;
+            padding: 1.5rem;
+            color: #92400e;
+            text-align: center;
+        }
+
+        .view-all-posts {
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 2rem;
+            background: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn:hover {
+            background: var(--secondary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text-primary);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        footer .social-links {
+            margin-bottom: 1rem;
+        }
+
+        footer .social-links a {
+            color: white;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .nav-links {
+                gap: 1rem;
+                font-size: 0.9rem;
+            }
+
+            .experience-header {
+                flex-direction: column;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Smooth scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Isha Khatana</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#blog">Blog</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Isha Khatana</h1>
+        <p class="subtitle">Lead AI Engineer</p>
+        <p class="tagline">Building production AI systems for semiconductor manufacturing, robotics, and generative AI | M.Tech IISc Bangalore</p>
+        <div class="social-links">
+            <a href="https://github.com/ishakhatana" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/isha-khatana/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://medium.com/@ishakhatana17" target="_blank" title="Medium"><i class="fab fa-medium"></i></a>
+            <a href="mailto:ishakhatana17@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>
+                    I'm a Lead AI Engineer at Samsung Electro-Mechanics with six years of experience building production AI systems 
+                    that solve real-world problems in semiconductor manufacturing, robotics, and generative AI applications.
+                </p>
+                <p>
+                    My work spans from developing VR teleoperation systems for dual-arm robots to building anomaly detection 
+                    pipelines for semiconductor fabrication. I'm passionate about the intersection of theoretical rigor and 
+                    practical engineering — making complex AI systems actually work in production.
+                </p>
+                <p>
+                    I hold an M.Tech from IISc Bangalore and a B.Tech from MNNIT Allahabad. Outside of AI engineering, 
+                    I'm interested in theatre and performing arts, and I write technical deep-dives on AI/ML topics.
+                </p>
+
+                <div class="interests">
+                    <span class="interest-tag">🤖 Production AI</span>
+                    <span class="interest-tag">🔬 Semiconductor AI</span>
+                    <span class="interest-tag">🦾 Robotics & VR</span>
+                    <span class="interest-tag">✨ Generative AI</span>
+                    <span class="interest-tag">🎭 Theatre</span>
+                    <span class="interest-tag">✍️ Technical Writing</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div>
+                            <div class="experience-title">Lead AI Engineer</div>
+                            <div class="experience-company">Samsung Electro-Mechanics</div>
+                        </div>
+                        <div class="experience-period">Present</div>
+                    </div>
+                    <div class="experience-description">
+                        <p>Leading AI initiatives across semiconductor manufacturing, robotics, and generative AI projects.</p>
+                        <ul>
+                            <li>Built production anomaly detection systems for semiconductor fabrication</li>
+                            <li>Developed VR teleoperation interfaces for dual-arm robot control in Isaac Lab</li>
+                            <li>Deployed generative AI solutions for enterprise applications</li>
+                            <li>Architected distributed GPU workload routing systems</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div>
+                            <div class="experience-title">M.Tech in Computer Science</div>
+                            <div class="experience-company">Indian Institute of Science (IISc), Bangalore</div>
+                        </div>
+                        <div class="experience-period">2018</div>
+                    </div>
+                    <div class="experience-description">
+                        <p>Specialized in artificial intelligence and machine learning with focus on deep learning systems.</p>
+                    </div>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div>
+                            <div class="experience-title">B.Tech in Computer Science</div>
+                            <div class="experience-company">MNNIT Allahabad</div>
+                        </div>
+                        <div class="experience-period">2016</div>
+                    </div>
+                    <div class="experience-description">
+                        <p>Strong foundation in computer science fundamentals and software engineering.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">🧠</div>
+                    <h3 class="project-title">SOMER</h3>
+                    <p class="project-description">
+                        Social Media Emotional Regulator - A GenAI-powered Chrome extension for mental health support. 
+                        Recognized at UNESCO Youth Hackathon 2025. Built with Python/FastAPI backend, DistilBERT classifier, 
+                        and comprehensive content intervention system.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://github.com/ishakhatana/somer" class="project-link" target="_blank">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">🦾</div>
+                    <h3 class="project-title">VR Robot Teleoperation</h3>
+                    <p class="project-description">
+                        Dual-arm robot control system using Meta Quest controllers in Isaac Lab. Implemented freeze/trigger-hold 
+                        control mode with motion history averaging to eliminate drift. Solved IK singularity issues with SVD method.
+                    </p>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">🔍</div>
+                    <h3 class="project-title">Distributed Anomaly Detection</h3>
+                    <p class="project-description">
+                        Production-scale anomaly detection system (AMMS) for semiconductor manufacturing with GPU workload 
+                        routing across multiple sites. 9-module architecture handling real-time inspection data analysis.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog">
+        <div class="container">
+            <h2 class="section-title">Recent Writing</h2>
+            <div id="blog-container">
+                <div class="loading">Loading latest posts from Medium...</div>
+            </div>
+            <div class="view-all-posts">
+                <a href="https://medium.com/@ishakhatana17" class="btn" target="_blank" rel="noopener">
+                    View All Posts on Medium
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/ishakhatana" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/isha-khatana/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://medium.com/@ishakhatana17" target="_blank" title="Medium"><i class="fab fa-medium"></i></a>
+            <a href="mailto:ishakhatana17@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p>&copy; 2024 Isha Khatana. Built with passion for AI and code.</p>
+    </footer>
+
+    <!-- JavaScript for Medium Blog Integration -->
+    <script>
+        // Configuration - UPDATE THESE VALUES
+        const MEDIUM_USERNAME = 'ishakhatana17';
+        const MAX_POSTS = 5; // Number of posts to display
+
+        async function loadMediumPosts() {
+            const container = document.getElementById('blog-container');
+            
+            try {
+                const rssUrl = `https://medium.com/feed/@${MEDIUM_USERNAME}`;
+                const apiUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`;
+                
+                const response = await fetch(apiUrl);
+                const data = await response.json();
+                
+                if (data.status !== 'ok') {
+                    throw new Error('Failed to fetch posts');
+                }
+                
+                const posts = data.items.slice(0, MAX_POSTS);
+                
+                if (posts.length === 0) {
+                    container.innerHTML = '<p class="error">No posts found. Please check your Medium username.</p>';
+                    return;
+                }
+                
+                container.innerHTML = '<div class="blog-grid">' + 
+                    posts.map(post => createBlogCard(post)).join('') + 
+                    '</div>';
+                
+            } catch (error) {
+                console.error('Error loading Medium posts:', error);
+                container.innerHTML = `
+                    <div class="error">
+                        <strong>Unable to load posts.</strong><br>
+                        Please check your Medium username in the configuration or try again later.
+                    </div>
+                `;
+            }
+        }
+
+        function createBlogCard(post) {
+            const date = new Date(post.pubDate).toLocaleDateString('en-US', {
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+            
+            const excerpt = stripHtml(post.description).substring(0, 250) + '...';
+            const tags = post.categories || [];
+            
+            return `
+                <article class="blog-card">
+                    <div class="blog-date">${date}</div>
+                    <h3 class="blog-title">
+                        <a href="${post.link}" target="_blank" rel="noopener">
+                            ${post.title}
+                        </a>
+                    </h3>
+                    <p class="blog-excerpt">${excerpt}</p>
+                    ${tags.length > 0 ? `
+                        <div class="blog-tags">
+                            ${tags.slice(0, 5).map(tag => `<span class="blog-tag">${tag}</span>`).join('')}
+                        </div>
+                    ` : ''}
+                    <a href="${post.link}" class="blog-link" target="_blank" rel="noopener">
+                        Read full article <i class="fas fa-arrow-right"></i>
+                    </a>
+                </article>
+            `;
+        }
+
+        function stripHtml(html) {
+            const tmp = document.createElement('div');
+            tmp.innerHTML = html;
+            return tmp.textContent || tmp.innerText || '';
+        }
+
+        // Load posts when page loads
+        document.addEventListener('DOMContentLoaded', loadMediumPosts);
+    </script>
+</body>
+</html>
