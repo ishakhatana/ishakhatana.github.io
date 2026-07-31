@@ -236,7 +236,7 @@
         /* Projects Section */
         .projects-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 2rem;
         }
 
@@ -577,6 +577,21 @@
         <div class="container">
             <h2 class="section-title">Featured Projects</h2>
             <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">&#127891;</div>
+                    <h3 class="project-title">EduGenie</h3>
+                    <p class="project-description">
+                        A privacy-conscious, source-aware AI study assistant for Class 10 learners. Combines hybrid BM25 and
+                        semantic retrieval, grounded answers with validated citations, adaptive quizzes, study planning, and
+                        an optional local LLM, with a Spark Bronze-Silver-Gold pipeline for educational analytics.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://github.com/ishakhatana/EduGenie" class="project-link" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+                </div>
+
                 <div class="project-card">
                     <div class="project-icon">🧠</div>
                     <h3 class="project-title">SOMER</h3>
